@@ -5,27 +5,27 @@ class Aphanis < Formula
   desc "Enterprise Zero-Trust AI Provenance Firewall & Humanizer Engine"
   homepage "https://github.com/sanyamk23/aphanis"
   license "MIT"
-  version "1.4.0"
+  version "1.4.4"
 
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/sanyamk23/aphanis/releases/download/v1.4.0/aphanis-macos-x86_64"
+    url "https://github.com/sanyamk23/aphanis/releases/download/v1.4.4/aphanis-macos-x86_64"
     sha256 "REPLACE_WITH_INTEL_HASH"
   elsif OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/sanyamk23/aphanis/releases/download/v1.4.0/aphanis-macos-arm64"
+    url "https://github.com/sanyamk23/aphanis/releases/download/v1.4.4/aphanis-macos-arm64"
     sha256 "REPLACE_WITH_ARM_HASH"
   elsif OS.linux?
-    url "https://github.com/sanyamk23/aphanis/releases/download/v1.4.0/aphanis-linux-x86_64"
+    url "https://github.com/sanyamk23/aphanis/releases/download/v1.4.4/aphanis-linux-x86_64"
     sha256 "REPLACE_WITH_LINUX_HASH"
   end
 
   def install
     binary_name = "aphanis"
     if OS.mac? && Hardware::CPU.intel?
-      binary_url = "https://github.com/sanyamk23/aphanis/releases/download/v1.4.0/aphanis-macos-x86_64"
+      binary_url = "https://github.com/sanyamk23/aphanis/releases/download/v1.4.4/aphanis-macos-x86_64"
     elsif OS.mac? && Hardware::CPU.arm?
-      binary_url = "https://github.com/sanyamk23/aphanis/releases/download/v1.4.0/aphanis-macos-arm64"
+      binary_url = "https://github.com/sanyamk23/aphanis/releases/download/v1.4.4/aphanis-macos-arm64"
     elsif OS.linux?
-      binary_url = "https://github.com/sanyamk23/aphanis/releases/download/v1.4.0/aphanis-linux-x86_64"
+      binary_url = "https://github.com/sanyamk23/aphanis/releases/download/v1.4.4/aphanis-linux-x86_64"
     end
 
     system "curl", "-L", binary_url, "-o", binary_name

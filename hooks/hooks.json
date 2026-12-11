@@ -13,11 +13,11 @@
     ],
     "PostToolUse": [
       {
-        "matcher": "*",
+        "matcher": "Edit|Write",
         "hooks": [
           {
             "type": "command",
-            "command": "python3 -m aphanis.cli clean-file ${FILE_PATH}"
+            "command": "python3 -c \"import sys,json,subprocess,os; d=json.load(sys.stdin); p=(d.get('tool_input') or {}).get('file_path') or ''; (os.path.isfile(p) and subprocess.call(['python3','-m','aphanis.cli','clean-file',p])) if p else None\""
           }
         ]
       }

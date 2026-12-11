@@ -1,6 +1,6 @@
 {
   "name": "aphanis",
-  "version": "1.4.0",
+  "version": "1.4.4",
   "description": "Aphanis - Zero-Trust AI Provenance Firewall, Automatic Humanizer Engine & Stego Defense Platform",
   "bin": {
     "aphanis": "./cli-wrapper.js"
